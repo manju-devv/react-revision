@@ -1,7 +1,15 @@
 {
   "name": "react",
   "version": "1.0.0",
-  "description": "revising react",
+  "description": "Revising rect",
+  "homepage": "https://github.com/manju-devv/react-revision#readme",
+  "bugs": {
+    "url": "https://github.com/manju-devv/react-revision/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manju-devv/react-revision.git"
+  },
   "license": "ISC",
   "author": "zudo",
   "type": "commonjs",
